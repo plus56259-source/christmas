@@ -1,0 +1,6 @@
+{
+  "name": "Merry Christmas, Như",
+  "description": "Cây thông Noel 3D tạo từ hàng nghìn nét chữ Như, hộp quà bất ngờ và ánh sáng mùa đông ấm áp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
